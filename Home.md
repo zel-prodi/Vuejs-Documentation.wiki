@@ -15,7 +15,9 @@
 **Visual Studio Code**
 1. Open your browser and Go to : [https://code.visualstudio.com/](https://code.visualstudio.com/)
 2. Click **Download**
+3. Unzip and install downloaded Visual Studio Code
 
-
+**Cmder**
+1.Open your browser and Go to : [https://code.visualstudio.com/](https://code.visualstudio.com/)
 
 
